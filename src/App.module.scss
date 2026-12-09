@@ -1,0 +1,69 @@
+@use "./styles/variables" as *;
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+.workspace {
+  flex: 1;
+  min-width: 0;
+}
+.topbar {
+  height: 74px;
+  border-bottom: 1px solid $border;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 38px;
+  color: $muted;
+  font-size: 14px;
+  strong {
+    color: $text;
+    font-weight: 600;
+  }
+}
+.main {
+  padding: 36px 38px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+.status {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 12px;
+  background: $surface;
+  padding: 9px 12px;
+  border: 1px solid $border;
+  border-radius: 30px;
+}
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #f59e0b;
+}
+.menuButton {
+  display: none;
+  background: none;
+  border: 0;
+  color: $text;
+}
+@media (max-width: 800px) {
+  .topbar {
+    padding: 0 18px;
+    height: 64px;
+  }
+  .main {
+    padding: 24px 18px;
+  }
+  .menuButton {
+    display: block;
+  }
+  .status {
+    font-size: 0;
+    padding: 10px;
+  }
+  .dot {
+    display: block;
+  }
+}
